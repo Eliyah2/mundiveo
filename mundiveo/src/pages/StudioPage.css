@@ -1,0 +1,76 @@
+
+.studio-content {
+  --background: #0b1620;
+  color: #e8f0f7;
+}
+
+.mundiveo-toolbar {
+  --background: #0b1620;
+  --color: #e8f0f7;
+  border-bottom: 1px solid #1c2b39;
+}
+
+.studio-layout {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+
+.upload-card {
+  background: #162838;
+  color: #e8f0f7;
+  border: 1px solid #263a4b;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.upload-zone {
+  padding: 35px;
+  text-align: center;
+  cursor: pointer;
+  background: #0b1620;
+  border: 2px dashed #34495c;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.upload-zone:hover {
+  border-color: #08bfa5;
+  background: #132b34;
+}
+
+.upload-icon {
+  font-size: 40px;
+  color: #08bfa5;
+}
+
+.upload-button {
+  --background: #08bfa5;
+  --color: #0b1620;
+  --border-radius: 8px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.selected-file {
+  background: #0b1620;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.status-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.success-message {
+  color: #08bfa5;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .studio-layout { padding: 12px; }
+  .upload-zone { padding: 20px; }
+}
