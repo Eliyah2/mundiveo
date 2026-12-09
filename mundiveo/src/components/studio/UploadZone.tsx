@@ -5,6 +5,8 @@ export default function UploadZone() {
   // TODO 3: functie die het type controleert en de state zet
   // TODO 4: handlers voor kiezen, dragover en drop
 
+  // comments are in fucking dutch this is SO unprofessional, PLEASE RECONSIDER YOUR CAREER
+
   return (
     <section>
       {/* TODO 5: sleepvak met knop en file-input */}
