@@ -1,17 +1,15 @@
-/** Uploadvak: kies of sleep een videobestand (F13a). */
+/** Upload section: choose or drag and drop a video file format (F13a). */
 export default function UploadZone() {
-  // TODO 1: state voor het gekozen bestand
-  // TODO 2: state voor de foutmelding
-  // TODO 3: functie die het type controleert en de state zet
-  // TODO 4: handlers voor kiezen, dragover en drop
-
-  // comments are in fucking dutch this is SO unprofessional, PLEASE RECONSIDER YOUR CAREER
+  // TODO 1: state for the chosen file
+  // TODO 2: state for the error message
+  // TODO 3: function that checks the type and sets state
+  // TODO 4: handlers for choosing, dragging, and dropping
 
   return (
     <section>
-      {/* TODO 5: sleepvak met knop en file-input */}
-      {/* TODO 6: foutmelding */}
-      {/* TODO 7: naam en grootte van het bestand */}
+      {/* TODO 5: section with button and file input */}
+      {/* TODO 6: error message */}
+      {/* TODO 7: name and size of the file */}
     </section>
   );
 }
