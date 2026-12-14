@@ -69,6 +69,7 @@ const StudioPage: React.FC = () => {
                 <h3>Video uploaden</h3>
 
                 <div className="upload-zone"
+                // what is e? what does it do??? this is terribly named!
                   onDragOver={e => e.preventDefault()}
                   onDrop={e => {
                     e.preventDefault();
